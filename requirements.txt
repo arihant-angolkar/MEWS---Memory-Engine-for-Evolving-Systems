@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic
+pytest
+pytest-asyncio
+httpx
+neo4j
+torch
+torch_geometric
+numpy
+scikit-learn
+sqlalchemy
+psycopg2-binary
+qdrant-client
+apscheduler
+groq
+sentence-transformers
